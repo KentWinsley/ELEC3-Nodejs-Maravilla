@@ -1,0 +1,14 @@
+{
+  "name": "n5-students-api",
+  "version": "1.0.0",
+  "description": "ELEC 3 N5 REST-style API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Kent Winsley R. Maravilla",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

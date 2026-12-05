@@ -1,0 +1,14 @@
+{
+  "name": "n6-middleware-api",
+  "version": "1.0.0",
+  "description": "ELEC 3 N6 middleware activity",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Kent Winsley R. Maravilla",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
